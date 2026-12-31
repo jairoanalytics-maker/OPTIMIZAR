@@ -687,7 +687,7 @@ blockquote{margin:32px 0;padding-left:26px;border-left:1px solid var(--gold);fon
 .stx p{margin:0;color:var(--mute);font-size:18px;max-width:620px}
 .tprog{height:1px;background:var(--line);margin-top:30px;overflow:hidden}.tprog i{display:block;height:100%;width:0;background:var(--gold)}
 .tprog i.run{animation:tprog 4.5s linear forwards}@keyframes tprog{to{width:100%}}
-@media(max-width:700px){.nd .yr{font-size:15px}.nd.on .yr{font-size:18px}.nd .cat{visibility:hidden}.nd:not(.on) .yr{opacity:.7}.stage{grid-template-columns:1fr}.track{margin-inline:16px}.nd:nth-child(odd):not(.on) .yr{opacity:0}}
+@media(max-width:700px){.nd .yr{font-size:15px}.nd.on .yr{font-size:18px}.nd .cat{visibility:hidden}.nd:not(.on) .yr{opacity:.7}.stage{grid-template-columns:1fr}.track{margin-inline:16px}.nd:nth-child(odd):not(:last-child):not(.on) .yr,.nd:nth-last-child(2):not(.on) .yr{opacity:0}}
 @media(max-width:860px){.founder{grid-template-columns:1fr}.fw::before{display:none}}
 </style>
 <section class="band alt" id="fundador" data-n="Fundador" data-ne="Founder"><div class="wrap">
@@ -1038,7 +1038,8 @@ const C=[
  {k:{pt:[["+30%","de produtividade"],["USD 5MM+","em redução de custos"]],en:[["+30%","productivity"],["USD 5MM+","in cost reduction"]]},s:{pt:"Logística",en:"Logistics"},h:"Logistics Strategy",l:{pt:"Escolhas que conectam a rede.",en:"Choices that connect the network."},m:{pt:"+30% de produtividade · USD 5MM+ em redução de custos",en:"+30% productivity · USD 5MM+ in cost reduction"},
   x:{pt:["Cadeias de suprimentos integradas, de ponta a ponta.","Elevar produtividade e margem sem perder nível de serviço.","Reengenharia de processos com inteligência de dados, automação com IA e programas de otimização de custos.","+30% de produtividade, mais de USD 5MM em redução de custos e expansão da margem EBITDA."],en:["Integrated end-to-end supply chains.","Raising productivity and margin without losing service level.","Process re-engineering with data intelligence, AI automation and cost optimization programs.","+30% productivity, over USD 5MM in cost reduction and expanded EBITDA margin."]}}];
 const TL=[
- ["1989",{pt:"Formação",en:"Education"},{pt:"Engenharia Elétrica e Eletrônica",en:"Electrical & Electronic Engineering"},{pt:"UNITAU. A base técnica e analítica que estrutura cada decisão.",en:"UNITAU. The technical and analytical foundation behind every decision."}],
+ ["1993",{pt:"Formação",en:"Education"},{pt:"Técnico em Eletroeletrônica",en:"Electrical & Electronics Technician"},{pt:"CTIG-UNESP. O início da formação técnica.",en:"CTIG-UNESP. Where the technical training began."}],
+ ["2000",{pt:"Formação",en:"Education"},{pt:"Engenharia Elétrica e Eletrônica",en:"Electrical & Electronic Engineering"},{pt:"UNITAU. A base técnica e analítica que estrutura cada decisão.",en:"UNITAU. The technical and analytical foundation behind every decision."}],
  ["2002",{pt:"Formação",en:"Education"},{pt:"MBL: Gerentes de Logística",en:"MBL: Logistics Managers"},{pt:"Pós-graduação pela Universidade AmBev, com foco em logística e operações.",en:"Postgraduate program at AmBev University, focused on logistics and operations."}],
  ["2003",{pt:"Formação",en:"Education"},{pt:"MBA em Gestão Empresarial",en:"MBA in Business Management"},{pt:"Fundação Getulio Vargas.",en:"Fundação Getulio Vargas (FGV)."}],
  ["2007",{pt:"Formação",en:"Education"},{pt:"MBA em Estratégia Empresarial",en:"MBA in Business Strategy"},{pt:"Fundação Getulio Vargas. Da operação à estratégia corporativa.",en:"Fundação Getulio Vargas (FGV). From operations to corporate strategy."}],
@@ -1057,7 +1058,7 @@ const TEMAS=["Discovery","Acceleration","Partnership","Board Advisory","Strategi
 const PV={pt:`<span class="kick">LGPD</span><h3>Aviso de privacidade</h3><p>Os dados informados no formulário (nome, e-mail, empresa, cargo e mensagem) são usados exclusivamente para responder à sua solicitação de contato pela OPTIMIZAR Soluções Empresariais.</p><p>Não compartilhamos seus dados com terceiros nem os usamos para envio de comunicações não solicitadas. Este site não utiliza cookies de rastreamento.</p><p>Você pode solicitar a qualquer momento o acesso, a correção ou a exclusão dos seus dados pelo e-mail cruzeiroreimer@gmail.com, conforme a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).</p>`,en:`<span class="kick">LGPD</span><h3>Privacy notice</h3><p>The data provided in the form (name, e-mail, company, role and message) is used exclusively to reply to your contact request by OPTIMIZAR Soluções Empresariais.</p><p>We do not share your data with third parties or use it for unsolicited communications. This site does not use tracking cookies.</p><p>You may request access to, correction or deletion of your data at any time at cruzeiroreimer@gmail.com, under Brazil's General Data Protection Law (Law 13,709/2018).</p>`};
 
 /* ---------- estado ---------- */
-const sel=new Set();let rec=null,ji=0,mi=0,li=4,ti=6,ci=0,flt=0;
+const sel=new Set();let rec=null,ji=0,mi=0,li=4,ti=7,ci=0,flt=0;
 
 /* ---------- render ---------- */
 const navHTML=()=>SECT.map(id=>{const s=$(id);return`<a href="#${id}">${lang=='en'?s.dataset.ne:s.dataset.n}</a>`}).join('');
